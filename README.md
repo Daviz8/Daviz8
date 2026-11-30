@@ -3,7 +3,7 @@ Hi there, I am Okoro Ezichi David 👋
         A junior Software Engineer.
 
 - 🔭 I am currently working on my startup 
-- 🌱 I’m currently learning everyday 
+- 🌱 I am  currently learning everyday 
 - 👯 I’m looking to collaborate on more real world projects
 - 🤔 I’m looking for help with cybersecurity
 - 📫 How to reach me:
