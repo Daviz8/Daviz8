@@ -4,7 +4,7 @@ Hi there, I am Okoro Ezichi David 👋
 
 - 🔭 I'm currently working on my startup 
 - 🌱 I am  currently learning everyday 
-- 👯 I’m looking to collaborate on more real world projects
+- 👯 I am looking to collaborate on more real world projects
 - 🤔 I’m looking for help with cybersecurity
 - 📫 How to reach me:
  Email : Okorowhyme234@gmail.com
