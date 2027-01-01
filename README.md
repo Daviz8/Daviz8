@@ -1,6 +1,6 @@
 
 Hi there, I am Okoro Ezichi David 👋
-        A junior Backend Engineer.
+        A Backend Engineer.
 
 - 🔭 I am currently working on my startup 
 - 🌱 I'm  currently learning everyday 
