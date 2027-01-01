@@ -3,9 +3,9 @@ Hi there, I am Okoro Ezichi David 👋
         A junior Backend Engineer.
 
 - 🔭 I am currently working on my startup 
-- 🌱 I am  currently learning everyday 
-- 👯 I am looking to collaborate on more real world projects
-- 🤔 I’m looking for help with cybersecurity
+- 🌱 I'm  currently learning everyday 
+- 👯 I'm looking to collaborate on more real world projects
+- 🤔 I'm looking for help with cybersecurity
 - 📫 How to reach me:
  Email : Okorowhyme234@gmail.com
  Linkedln: https://www.linkedin.com/in/%20daviz8
